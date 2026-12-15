@@ -1,0 +1,397 @@
+/* ============================================
+   DAILY INTEREST CALCULATOR — blog.css
+   Dedicated styling for Blog Hub & Articles
+   ============================================ */
+
+.wrapper.blog-wrapper {
+  max-width: 840px;
+}
+
+/* ── Top Navigation Pills ──────────────────────── */
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.top-nav a {
+  padding: 7px 15px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.top-nav a:hover,
+.top-nav a.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(255, 153, 51, 0.1);
+  font-weight: 600;
+}
+
+/* ── Blog Hub Filter Tabs ──────────────────────── */
+.cluster-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.cluster-tab {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--text-muted);
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.cluster-tab:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.cluster-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(255, 153, 51, 0.25);
+}
+
+/* ── Blog Hub Cards Grid ───────────────────────── */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 680px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.blog-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.blog-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.blog-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: rgba(255, 153, 51, 0.14);
+  color: #b85800;
+}
+
+.blog-card h2 {
+  font-size: 18px;
+  line-height: 1.38;
+  margin: 0;
+  font-weight: 700;
+}
+
+.blog-card h2 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.blog-card h2 a:hover {
+  color: var(--accent);
+}
+
+.blog-card p {
+  font-size: 13.8px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+  flex-grow: 1;
+}
+
+.blog-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--surface2);
+  font-size: 13px;
+}
+
+.blog-read-more {
+  color: #c86400;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.blog-read-more:hover {
+  text-decoration: underline;
+}
+
+/* ── Article Header & Breadcrumb ───────────────── */
+.article-header {
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.breadcrumb a {
+  color: #c86400;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.article-title {
+  font-size: 30px;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 10px 0 10px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .article-title {
+    font-size: 24px;
+  }
+}
+
+.blog-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ── Article Typography & Blocks ───────────────── */
+.article-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: #2c2c2e;
+}
+
+.article-body h2 {
+  font-size: 21px;
+  line-height: 1.32;
+  margin-top: 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--surface2);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.article-body h3 {
+  font-size: 17px;
+  line-height: 1.38;
+  margin-top: 8px;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.article-body p {
+  color: #2c2c2e;
+}
+
+.article-body ul,
+.article-body ol {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #2c2c2e;
+}
+
+.article-body li strong {
+  color: var(--text);
+}
+
+.article-body code {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-size: 0.9em;
+  color: var(--text);
+}
+
+.article-body a {
+  color: #c86400;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.article-body a:hover {
+  color: var(--accent);
+}
+
+/* ── Key Takeaways Callout ─────────────────────── */
+.takeaways-box {
+  background: rgba(255, 153, 51, 0.08);
+  border: 1px solid rgba(255, 153, 51, 0.25);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin: 4px 0 8px;
+}
+
+.takeaways-box > strong {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+.takeaways-box ul {
+  padding-left: 18px;
+  margin: 0;
+  gap: 8px;
+}
+
+/* ── Tables inside Articles ────────────────────── */
+.article-body .table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin: 6px 0;
+}
+
+.article-body .info-table {
+  margin: 0;
+  min-width: 540px;
+  font-size: 13.8px;
+}
+
+.article-body .info-table th {
+  background: var(--surface2);
+  color: var(--text);
+  font-weight: 600;
+  padding: 11px 14px;
+}
+
+.article-body .info-table td {
+  padding: 10px 14px;
+  vertical-align: top;
+}
+
+.article-body .info-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.article-body .info-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── Calculator CTA & Related Guides ───────────── */
+.blog-cta-box {
+  background: linear-gradient(135deg, rgba(255, 153, 51, 0.09), rgba(18, 136, 7, 0.06));
+  border: 1px solid rgba(255, 153, 51, 0.35);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.blog-cta-box > strong {
+  font-size: 16px;
+  color: var(--text);
+}
+
+.blog-cta-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.blog-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none !important;
+  box-shadow: 0 3px 10px rgba(255, 153, 51, 0.25);
+  transition: var(--transition);
+}
+
+.blog-cta-btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.related-links-card {
+  margin-top: 4px;
+  padding: 20px 22px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.related-links-card h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.related-links-card ul {
+  margin: 0;
+}
+
+.article-disclaimer {
+  margin-top: 6px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
