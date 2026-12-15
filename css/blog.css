@@ -296,7 +296,10 @@
 /* ── Tables inside Articles ────────────────────── */
 .article-body .table-scroll {
   width: 100%;
+  max-height: none;
   overflow-x: auto;
+  overflow-y: visible;
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   margin: 6px 0;
