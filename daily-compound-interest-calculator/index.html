@@ -122,7 +122,7 @@
   ]
   </script>
 
-  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/style.css?v=20261220" />
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
@@ -144,15 +144,15 @@
 
   <div class="wrapper">
 
-    <!-- Header — logo + tagline only (h1 moved inside <main> per FIX #14) -->
+    <!-- Header -->
     <header class="header">
       <div class="logo">
         <a href="../index.html" style="text-decoration: none; display: flex; align-items: center; gap: 8px;">
-          <img src="../assets/favicon.png" alt="Daily Interest Calculator Logo" class="logo-img" width="32" height="32"
-            loading="lazy" />
+          <img src="../assets/favicon.png" alt="Daily Interest Calculator Logo" class="logo-img" width="32" height="32" />
           <span class="logo-text">DailyInterestCalculator<em>.in</em></span>
         </a>
       </div>
+      <h1 class="hero-headline">Daily Compound Interest Calculator</h1>
       <p class="hero-sub">Grow Your Wealth — Compound Interest Calculated Per Day.</p>
       <p class="tagline">Enter your principal, rate, and number of days to see the power of daily compounding —
         perfect for Fixed Deposits (FDs), Savings Accounts, and modern investments.</p>
@@ -161,10 +161,13 @@
     <!-- Main Card -->
     <main class="card" aria-label="Daily Compound Interest Calculator">
 
-      <!-- FIX #14: h1 is now inside <main> — correct SEO document outline -->
-      <h1 class="hero-headline">Daily Compound Interest Calculator</h1>
+      <div class="card-label">CALCULATORS</div>
 
-      <div class="card-label">DAILY COMPOUND CALCULATOR</div>
+      <!-- Main Menu Tabs -->
+      <div class="main-menu-tabs" role="navigation" aria-label="Main calculator category">
+        <a href="../index.html" class="main-menu-btn active" aria-current="page">Interest Calculator</a>
+        <a href="../gst-calculator/exclusive/" class="main-menu-btn">GST Calculator</a>
+      </div>
 
       <!-- Mode Toggle -->
       <div class="mode-toggle">
@@ -370,7 +373,8 @@
         <p>Let's look at a realistic example. Suppose you invest ₹1,00,000 at a 7% annual interest rate for 5 years
           (1,825 days). Here is how simple interest compares with daily compound interest:</p>
 
-        <table class="premium-table">
+        <div class="table-scroll">
+          <table class="premium-table">
           <thead>
             <tr>
               <th>Interest Type</th>
@@ -397,7 +401,8 @@
               <td><strong>₹41,902</strong></td>
             </tr>
           </tbody>
-        </table>
+          </table>
+        </div>
 
         <div class="highlight-box">
           <p>💡 <strong>Key Takeaway:</strong> Simply choosing an account that offers daily compounding gives you an
@@ -510,6 +515,7 @@
       <div class="footer-links">
         <a href="../index.html">Daily Simple Interest</a>
         <a href="../byaj-calculator/">Byaj Calculator</a>
+        <a href="../gst-calculator/exclusive/">GST Calculator</a>
         <a href="../about.html">About Us</a>
         <a href="../blog/">Blog</a>
         <a href="../privacy.html">Privacy Policy</a>
@@ -525,7 +531,7 @@
 
   </div>
 
-  <script src="../js/calculator.js" defer></script>
+  <script src="js/calculator.js" defer></script>
 </body>
 
 </html>

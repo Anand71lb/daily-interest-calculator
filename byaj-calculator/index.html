@@ -34,7 +34,7 @@
     content="Calculate Desi Byaj per ₹100 per month (Saikda) with exact date-to-date Simple &amp; Yearly Compound interest." />
   <meta name="twitter:image" content="https://dailyinterestcalculator.in/assets/og-image.png" />
 
-  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/style.css?v=20261220" />
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
@@ -131,13 +131,19 @@
       </div>
       <h1 class="hero-headline">Byaj Calculator</h1>
       <p class="hero-sub">Desi / Village Interest (₹ per ₹100 / Month) — Calculated Instantly.</p>
-      <p class="tagline">Calculate Sadharan &amp; Chakravridhi Byaj date-to-date with Saikda presets and WhatsApp slip sharing.</p>
+      <p class="tagline">Calculate Sadharan &amp; Chakravridhi Byaj for Weeks, Months, or Years with Saikda presets and WhatsApp slip sharing.</p>
     </header>
 
     <!-- Main Card -->
     <main class="card" aria-label="Byaj Calculator">
 
-      <div class="card-label">VILLAGE INTEREST (BYAJ) CALCULATOR</div>
+      <div class="card-label">CALCULATORS</div>
+
+      <!-- Main Menu Tabs -->
+      <div class="main-menu-tabs" role="navigation" aria-label="Main calculator category">
+        <a href="../index.html" class="main-menu-btn active" aria-current="page">Interest Calculator</a>
+        <a href="../gst-calculator/exclusive/" class="main-menu-btn">GST Calculator</a>
+      </div>
 
       <!-- Navigation Mode Toggle -->
       <div class="mode-toggle" role="navigation" aria-label="Calculator type">
@@ -366,82 +372,86 @@
         <h2>⚖️ Sadharan Byaj vs. Chakravridhi Byaj (Difference Table)</h2>
         <p>Understanding whether your loan uses <strong>Simple Interest (Sadharan Byaj)</strong> or
           <strong>Yearly Compound Interest (Chakravridhi Byaj)</strong> makes a big difference over 1+ years:</p>
-        <table class="info-table">
-          <thead>
-            <tr>
-              <th>Feature</th>
-              <th>Sadharan Byaj (Simple)</th>
-              <th>Chakravridhi Byaj (Compound)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Interest Basis</strong></td>
-              <td>Original principal only</td>
-              <td>Principal + previous years' unpaid interest</td>
-            </tr>
-            <tr>
-              <td><strong>Growth Pattern</strong></td>
-              <td>Fixed every week / month / year</td>
-              <td>Compounds annually (<em>Sood par Sood</em>)</td>
-            </tr>
-            <tr>
-              <td><strong>Formula</strong></td>
-              <td>P × r × t</td>
-              <td>P × (1 + r)<sup>n</sup> for full years + simple for remainder</td>
-            </tr>
-            <tr>
-              <td><strong>Best For</strong></td>
-              <td>Short-term loans (weeks / few months)</td>
-              <td>Multi-year loans without annual settlement</td>
-            </tr>
-            <tr>
-              <td><strong>₹50,000 @ ₹2/mo (2 Yrs)</strong></td>
-              <td>₹24,000 Byaj (Total: ₹74,000)</td>
-              <td>₹26,880 Byaj (Total: ₹76,880)</td>
-            </tr>
-          </tbody>
-        </table>
+        <div class="table-scroll">
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Sadharan Byaj (Simple)</th>
+                <th>Chakravridhi Byaj (Compound)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Interest Basis</strong></td>
+                <td>Original principal only</td>
+                <td>Principal + previous years' unpaid interest</td>
+              </tr>
+              <tr>
+                <td><strong>Growth Pattern</strong></td>
+                <td>Fixed every week / month / year</td>
+                <td>Compounds annually (<em>Sood par Sood</em>)</td>
+              </tr>
+              <tr>
+                <td><strong>Formula</strong></td>
+                <td>P × r × t</td>
+                <td>P × (1 + r)<sup>n</sup> for full years + simple for remainder</td>
+              </tr>
+              <tr>
+                <td><strong>Best For</strong></td>
+                <td>Short-term loans (weeks / few months)</td>
+                <td>Multi-year loans without annual settlement</td>
+              </tr>
+              <tr>
+                <td><strong>₹50,000 @ ₹2/mo (2 Yrs)</strong></td>
+                <td>₹24,000 Byaj (Total: ₹74,000)</td>
+                <td>₹26,880 Byaj (Total: ₹76,880)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section class="content-card">
         <h2>📋 Saikda &amp; Hafta Rate Conversion Table</h2>
-        <table class="info-table">
-          <thead>
-            <tr>
-              <th>Local Rate</th>
-              <th>Type</th>
-              <th>Annual Rate (% p.a.)</th>
-              <th>Byaj on ₹10,000</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>₹1 per ₹100 / month</td>
-              <td>Saikda (Monthly)</td>
-              <td>12% p.a.</td>
-              <td>₹100 / month</td>
-            </tr>
-            <tr>
-              <td>₹1.5 per ₹100 / month</td>
-              <td>Saikda (Monthly)</td>
-              <td>18% p.a.</td>
-              <td>₹150 / month</td>
-            </tr>
-            <tr>
-              <td>₹2 per ₹100 / month</td>
-              <td>Saikda (Monthly)</td>
-              <td>24% p.a.</td>
-              <td>₹200 / month</td>
-            </tr>
-            <tr>
-              <td>₹1 per ₹100 / week</td>
-              <td>Hafta (Weekly)</td>
-              <td>52% p.a.</td>
-              <td>₹100 / week</td>
-            </tr>
-          </tbody>
-        </table>
+        <div class="table-scroll">
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>Local Rate</th>
+                <th>Type</th>
+                <th>Annual Rate (% p.a.)</th>
+                <th>Byaj on ₹10,000</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>₹1 per ₹100 / month</td>
+                <td>Saikda (Monthly)</td>
+                <td>12% p.a.</td>
+                <td>₹100 / month</td>
+              </tr>
+              <tr>
+                <td>₹1.5 per ₹100 / month</td>
+                <td>Saikda (Monthly)</td>
+                <td>18% p.a.</td>
+                <td>₹150 / month</td>
+              </tr>
+              <tr>
+                <td>₹2 per ₹100 / month</td>
+                <td>Saikda (Monthly)</td>
+                <td>24% p.a.</td>
+                <td>₹200 / month</td>
+              </tr>
+              <tr>
+                <td>₹1 per ₹100 / week</td>
+                <td>Hafta (Weekly)</td>
+                <td>52% p.a.</td>
+                <td>₹100 / week</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section class="content-card">
@@ -482,6 +492,7 @@
         <a href="../index.html">Simple Interest</a>
         <a href="../daily-compound-interest-calculator/">Daily Compound</a>
         <a href="index.html">Byaj Calculator</a>
+        <a href="../gst-calculator/exclusive/">GST Calculator</a>
         <a href="../about.html">About Us</a>
         <a href="../blog/">Blog</a>
         <a href="../privacy.html">Privacy Policy</a>

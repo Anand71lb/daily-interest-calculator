@@ -177,6 +177,51 @@ body {
   margin-bottom: 20px;
 }
 
+/* ── Main Menu Tabs (Top-Level Categories) ──────── */
+.main-menu-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.main-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.main-menu-btn:hover:not(.active) {
+  border-color: var(--border-hover);
+  color: var(--text);
+  background: var(--surface2);
+}
+
+.main-menu-btn.active {
+  background: var(--text);
+  border-color: var(--text);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(29, 29, 31, 0.16);
+}
+
+@media (max-width: 480px) {
+  .main-menu-btn {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+}
+
 /* ── Mode Toggle ────────────────────────────────── */
 .mode-toggle {
   display: flex;
@@ -303,7 +348,13 @@ body {
 .input-wrap:has(.input-prefix) input { padding-left: 34px; }
 
 .select-wrap { position: relative; }
-.select-wrap select { padding-right: 36px; cursor: pointer; }
+.select-wrap select {
+  padding-right: 36px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
 
 .select-arrow {
   position: absolute;
@@ -720,6 +771,13 @@ body {
   border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--surface2);
+}
+
+.content-card .table-scroll {
+  max-height: none;
+  overflow-x: auto;
+  overflow-y: visible;
+  background: var(--surface);
 }
 
 /* Custom scrollbar */
